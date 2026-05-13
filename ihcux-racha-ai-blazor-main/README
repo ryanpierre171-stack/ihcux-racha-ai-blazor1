@@ -1,0 +1,5 @@
+Implementação Blazor
+A hierarquia visual criada no Miro foi organizada em componentes Blazor para facilitar a reutilização e a separação da interface. O `Dashboard.razor` ficou responsável pela estrutura principal da página, enquanto o `GrupoCard.razor` foi criado para representar cada grupo de gastos individualmente, mantendo o layout mais organizado e responsivo.
+
+ Dificuldade Técnica
+A maior dificuldade foi componentizar o `GrupoCard`, principalmente na passagem de dados usando parâmetros e na lógica para alterar automaticamente as cores conforme o usuário estivesse no vermelho ou tivesse valores a receber.
